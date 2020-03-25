@@ -1,11 +1,11 @@
 
-Sherif ElSherif
-Senior Data Analyst/ Tech Lead
-Kitchener, ON 
-SELSHERIF20@GMAIL.COM   | Mobile: (+1)647-403 5968
+# Sherif ElSherif
+## Senior Data Analyst/ Tech Lead
+**Kitchener, ON **
+### SELSHERIF20@GMAIL.COM   | Mobile: (+1)647-403 5968
 
 
-Summary
+**Summary**
 •	Result driven, Task-oriented Data Analyst with 9+ years of experience in a wide array of functions in Information Technology field including Development, Analysis, Integration, and Operation.
 •	Domain expertise in Telecommunications, Marketing Analytics and Sales operations with experience in Revenue & Business Assurance, Cost & Margin Analysis, SAAS Metrics and fraud detection.
 •	Experience with Data cleansing, Transformation, Normalization and Integration.
@@ -15,16 +15,16 @@ Summary
 •	Experience with Google Cloud Solutions, BigQuery, Datalab, Dataprep and Data Studio.
 •	Excellent Analytical Thinking, Problem Solving, Communication & Time Management Skills
 
-Education 
+**Education **
 •	Master of Computer Science in AI and Data Analytics (2022), Western University
 •	Bachelor of Computer Science, Ain Shams University.
 •	Specialization of Software Product Management, University of Alberta.
 
-Professional Certifications
+**Professional Certifications**
 •	IIBA Certified Business Analyst Professional (CBAP)
 •	ITIL Certification in IT Service Management 
 
-Professional Experience
+**Professional Experience**
 
 Senior Data Analyst/Tech Lead, Rogers Communications, Oct 2018 – Present (1 Year, 5 Months)
 •	Working with the Fraud Detection department.
