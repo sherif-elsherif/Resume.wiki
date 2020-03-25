@@ -75,6 +75,6 @@ Project Management Professional (PMP), Professional Business Analyst- PMI, Busin
 * Building complex queries with focus on query optimization and performance enhancements.
 * Data Analysis tools: MicroStrategy, Tableau, RapidMiner, SAS Guide, and SAS Enterprise Miner.
 
-Soft Skills
-•	Problem solving skills, Conflict Management, Systems Thinking, Communication Skills, Time Management, Meeting deadlines, Leadership, Attention to details, Organized, Collaborative, Can work in a Team or Work Independently.
+**Soft Skills**
+Problem solving skills, Conflict Management, Systems Thinking, Communication Skills, Time Management, Meeting deadlines, Leadership, Attention to details, Organized, Collaborative, Can work in a Team or Work Independently.
 
