@@ -1,5 +1,5 @@
 
-# Senior Data Analyst/ Tech Lead
+## Senior Data Analyst/ Tech Lead
 **Kitchener, ON **
 ### SELSHERIF20@GMAIL.COM   | Mobile: (+1)647-403 5968
 
@@ -13,7 +13,7 @@
 * Experience with Google Cloud Solutions, BigQuery, Datalab, Dataprep and Data Studio.
 * Excellent Analytical Thinking, Problem Solving, Communication & Time Management Skills
 
-**Education **
+**Education**
 * Master of Computer Science in AI and Data Analytics (2022), Western University
 * Bachelor of Computer Science, Ain Shams University.
 * Specialization of Software Product Management, University of Alberta.
@@ -61,19 +61,19 @@
 * Making sure that our Billing, Mediation and provisioning Servers are running with no issue with 97% up time SLA.
 
 **Java Software Developer, NTG Clarity Networks Inc., Jun 2007 – Jan 2009 (1 Years, 9 Months)**
-•	Working as Java EE Developer using Java and Oracle 10g DB 
-•	Developing the Customer Relationship and Order Management Modules screens.
-•	Writing code in Java, PL/SQL, shell script, building SOAP and RESTFUL web services. 
+* Working as Java EE Developer using Java and Oracle 10g DB 
+* Developing the Customer Relationship and Order Management Modules screens.
+* Writing code in Java, PL/SQL, shell script, building SOAP and RESTFUL web services. 
 
-Trainings & Courses
+**Trainings & Courses**
 Project Management Professional (PMP), Professional Business Analyst- PMI, Business Analysis Fundamentals, Risk Management: Identifying Risks, Revenue Assurance & Fraud Management Best Practice, Finance for Non-Financial Managers, Data Science Fundamentals (Statistics Fundamentals, Hypotheses Testing, ANOVA, Regression Analysis)
 
-Technical Experience (Programming Languages & Tools)
-•	Python, Pandas, NumPy and SciKit-Learn for predictive analytics.
-•	Google Cloud technologies like BigQuery, Datalab, Dataprep, and Data Studio.
-•	Java, C#, Shell Scripting, Oracle PL/SQL, MS SQL Server, VB.net, C++, R, XML.
-•	Building complex queries with focus on query optimization and performance enhancements.
-•	Data Analysis tools: MicroStrategy, Tableau, RapidMiner, SAS Guide, and SAS Enterprise Miner.
+**Technical Experience (Programming Languages & Tools)**
+* Python, Pandas, NumPy and SciKit-Learn for predictive analytics.
+* Google Cloud technologies like BigQuery, Datalab, Dataprep, and Data Studio.
+* Java, C#, Shell Scripting, Oracle PL/SQL, MS SQL Server, VB.net, C++, R, XML.
+* Building complex queries with focus on query optimization and performance enhancements.
+* Data Analysis tools: MicroStrategy, Tableau, RapidMiner, SAS Guide, and SAS Enterprise Miner.
 
 Soft Skills
 •	Problem solving skills, Conflict Management, Systems Thinking, Communication Skills, Time Management, Meeting deadlines, Leadership, Attention to details, Organized, Collaborative, Can work in a Team or Work Independently.
