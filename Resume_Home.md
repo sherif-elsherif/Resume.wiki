@@ -55,7 +55,7 @@
 * Analyzing, documenting and enhancing business processes and requirements 
 * Managing IT service delivery and product strategic plans
 
-**BSS Support Analyst, Motorola, Feb 2009 – Sep 2010 (1 Years, 8 Months) **
+**BSS Support Analyst, Motorola, Feb 2009 – Sep 2010 (1 Years, 8 Months)**
 * Involved in the requirements collection and analysis for new projects and CRs in the Workflow engine, CRM and Order Management. 
 * Working on site with the customer to support, analyze and document business processes and requirements, while working with end users to design, configure, test deploy new CRs
 * Making sure that our Billing, Mediation and provisioning Servers are running with no issue with 97% up time SLA.
