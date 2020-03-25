@@ -1,19 +1,17 @@
 
-# Sherif ElSherif
-## Senior Data Analyst/ Tech Lead
+# Senior Data Analyst/ Tech Lead
 **Kitchener, ON **
 ### SELSHERIF20@GMAIL.COM   | Mobile: (+1)647-403 5968
 
 
 **Summary**
-	* Result driven, Task-oriented Data Analyst with 9+ years of experience in a wide array of functions in Information Technology field including Development, Analysis, Integration, and Operation.
-* 	Domain expertise in Telecommunications, Marketing Analytics and Sales operations with experience in Revenue & Business Assurance, Cost & Margin Analysis, SAAS Metrics and fraud detection.
-* 	Experience with Data cleansing, Transformation, Normalization and Integration.
-* 	Experience building powerful dashboards and reports providing management with useful insights and Statistical Analysis allowing them to make data-driven decisions.
-* 	Extensive Experience in Data Analysis, Business Analysis, Requirements Analysis, Solution Evaluation.
-* 	Fluency with Python, Java, C#, C++, PL/SQL, Google Cloud, Scikit Learn, Jupyter, SAS, Tableau.
-* •	Experience with Google Cloud Solutions, BigQuery, Datalab, Dataprep and Data Studio.
-* •	Excellent Analytical Thinking, Problem Solving, Communication & Time Management Skills
+* Result driven, Task-oriented Data Analyst with 9+ years of experience in a wide array of functions in Information Technology field including Development, Analysis, Integration, and Operation.
+* Domain expertise in Telecommunications, Marketing Analytics and Sales operations with experience in Revenue & Business Assurance, Cost & Margin Analysis, SAAS Metrics and fraud detection.* 	Experience with Data cleansing, Transformation, Normalization and Integration.
+* Experience building powerful dashboards and reports providing management with useful insights and Statistical Analysis allowing them to make data-driven decisions.
+* Extensive Experience in Data Analysis, Business Analysis, Requirements Analysis, Solution Evaluation.
+* Fluency with Python, Java, C#, C++, PL/SQL, Google Cloud, Scikit Learn, Jupyter, SAS, Tableau.
+* Experience with Google Cloud Solutions, BigQuery, Datalab, Dataprep and Data Studio.
+* Excellent Analytical Thinking, Problem Solving, Communication & Time Management Skills
 
 **Education **
 * Master of Computer Science in AI and Data Analytics (2022), Western University
